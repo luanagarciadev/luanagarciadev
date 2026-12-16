@@ -1,1 +1,1 @@
-![Prévia da página]()
+![Prévia da página](banner.svg)
